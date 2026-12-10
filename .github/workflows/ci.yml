@@ -1,7 +1,7 @@
 name: CI
-
 on:
   push:
+    branches: [main]
   pull_request:
 
 jobs:
@@ -10,13 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install pytest
-      - name: Metrics match an independent recomputation
-        run: pytest -q
-      - name: Data and dashboard are reproducible from source
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+      - name: Committed data, metrics and page are what the code produces
         run: |
-          python src/generate.py
-          python src/build.py
-          git diff --exit-code -- data docs
+          python -m adoption.build
+          git diff --exit-code -- data metrics docs

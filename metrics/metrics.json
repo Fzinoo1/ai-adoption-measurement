@@ -1,0 +1,678 @@
+{
+  "last_week": 16,
+  "headline": {
+    "licensed": 480,
+    "weekly_active_rate": 0.642,
+    "weekly_active_rate_week1": 0.465,
+    "habitual_share": 0.523,
+    "hours_saved_per_week": {
+      "low": 128,
+      "mid": 203
+    },
+    "target_department": "Finance and compliance",
+    "target_rate_before": 0.192,
+    "target_rate_now": 0.742
+  },
+  "weekly_active_by_department": [
+    {
+      "week": 1,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 84,
+      "rate": 0.6
+    },
+    {
+      "week": 1,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 24,
+      "rate": 0.2
+    },
+    {
+      "week": 1,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 54,
+      "rate": 0.386
+    },
+    {
+      "week": 1,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 61,
+      "rate": 0.762
+    },
+    {
+      "week": 2,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 86,
+      "rate": 0.614
+    },
+    {
+      "week": 2,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 27,
+      "rate": 0.225
+    },
+    {
+      "week": 2,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 67,
+      "rate": 0.479
+    },
+    {
+      "week": 2,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 65,
+      "rate": 0.813
+    },
+    {
+      "week": 3,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 91,
+      "rate": 0.65
+    },
+    {
+      "week": 3,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 23,
+      "rate": 0.192
+    },
+    {
+      "week": 3,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 59,
+      "rate": 0.421
+    },
+    {
+      "week": 3,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 61,
+      "rate": 0.762
+    },
+    {
+      "week": 4,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 88,
+      "rate": 0.629
+    },
+    {
+      "week": 4,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 26,
+      "rate": 0.217
+    },
+    {
+      "week": 4,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 78,
+      "rate": 0.557
+    },
+    {
+      "week": 4,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 66,
+      "rate": 0.825
+    },
+    {
+      "week": 5,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 91,
+      "rate": 0.65
+    },
+    {
+      "week": 5,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 23,
+      "rate": 0.192
+    },
+    {
+      "week": 5,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 70,
+      "rate": 0.5
+    },
+    {
+      "week": 5,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 60,
+      "rate": 0.75
+    },
+    {
+      "week": 6,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 65,
+      "rate": 0.464
+    },
+    {
+      "week": 6,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 50,
+      "rate": 0.417
+    },
+    {
+      "week": 6,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 89,
+      "rate": 0.636
+    },
+    {
+      "week": 6,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 69,
+      "rate": 0.863
+    },
+    {
+      "week": 7,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 70,
+      "rate": 0.5
+    },
+    {
+      "week": 7,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 56,
+      "rate": 0.467
+    },
+    {
+      "week": 7,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 69,
+      "rate": 0.493
+    },
+    {
+      "week": 7,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 72,
+      "rate": 0.9
+    },
+    {
+      "week": 8,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 85,
+      "rate": 0.607
+    },
+    {
+      "week": 8,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 80,
+      "rate": 0.667
+    },
+    {
+      "week": 8,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 82,
+      "rate": 0.586
+    },
+    {
+      "week": 8,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 68,
+      "rate": 0.85
+    },
+    {
+      "week": 9,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 77,
+      "rate": 0.55
+    },
+    {
+      "week": 9,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 68,
+      "rate": 0.567
+    },
+    {
+      "week": 9,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 84,
+      "rate": 0.6
+    },
+    {
+      "week": 9,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 65,
+      "rate": 0.813
+    },
+    {
+      "week": 10,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 77,
+      "rate": 0.55
+    },
+    {
+      "week": 10,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 84,
+      "rate": 0.7
+    },
+    {
+      "week": 10,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 79,
+      "rate": 0.564
+    },
+    {
+      "week": 10,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 67,
+      "rate": 0.838
+    },
+    {
+      "week": 11,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 69,
+      "rate": 0.493
+    },
+    {
+      "week": 11,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 81,
+      "rate": 0.675
+    },
+    {
+      "week": 11,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 89,
+      "rate": 0.636
+    },
+    {
+      "week": 11,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 66,
+      "rate": 0.825
+    },
+    {
+      "week": 12,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 75,
+      "rate": 0.536
+    },
+    {
+      "week": 12,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 90,
+      "rate": 0.75
+    },
+    {
+      "week": 12,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 80,
+      "rate": 0.571
+    },
+    {
+      "week": 12,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 66,
+      "rate": 0.825
+    },
+    {
+      "week": 13,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 67,
+      "rate": 0.479
+    },
+    {
+      "week": 13,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 92,
+      "rate": 0.767
+    },
+    {
+      "week": 13,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 75,
+      "rate": 0.536
+    },
+    {
+      "week": 13,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 70,
+      "rate": 0.875
+    },
+    {
+      "week": 14,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 69,
+      "rate": 0.493
+    },
+    {
+      "week": 14,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 88,
+      "rate": 0.733
+    },
+    {
+      "week": 14,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 78,
+      "rate": 0.557
+    },
+    {
+      "week": 14,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 70,
+      "rate": 0.875
+    },
+    {
+      "week": 15,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 71,
+      "rate": 0.507
+    },
+    {
+      "week": 15,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 82,
+      "rate": 0.683
+    },
+    {
+      "week": 15,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 87,
+      "rate": 0.621
+    },
+    {
+      "week": 15,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 61,
+      "rate": 0.762
+    },
+    {
+      "week": 16,
+      "department": "Client services",
+      "licensed": 140,
+      "active": 68,
+      "rate": 0.486
+    },
+    {
+      "week": 16,
+      "department": "Finance and compliance",
+      "licensed": 120,
+      "active": 89,
+      "rate": 0.742
+    },
+    {
+      "week": 16,
+      "department": "Operations",
+      "licensed": 140,
+      "active": 86,
+      "rate": 0.614
+    },
+    {
+      "week": 16,
+      "department": "Technology",
+      "licensed": 80,
+      "active": 65,
+      "rate": 0.813
+    }
+  ],
+  "weekly_active_total": [
+    {
+      "week": 1,
+      "licensed": 480,
+      "active": 223,
+      "rate": 0.465
+    },
+    {
+      "week": 2,
+      "licensed": 480,
+      "active": 245,
+      "rate": 0.51
+    },
+    {
+      "week": 3,
+      "licensed": 480,
+      "active": 234,
+      "rate": 0.487
+    },
+    {
+      "week": 4,
+      "licensed": 480,
+      "active": 258,
+      "rate": 0.537
+    },
+    {
+      "week": 5,
+      "licensed": 480,
+      "active": 244,
+      "rate": 0.508
+    },
+    {
+      "week": 6,
+      "licensed": 480,
+      "active": 273,
+      "rate": 0.569
+    },
+    {
+      "week": 7,
+      "licensed": 480,
+      "active": 267,
+      "rate": 0.556
+    },
+    {
+      "week": 8,
+      "licensed": 480,
+      "active": 315,
+      "rate": 0.656
+    },
+    {
+      "week": 9,
+      "licensed": 480,
+      "active": 294,
+      "rate": 0.613
+    },
+    {
+      "week": 10,
+      "licensed": 480,
+      "active": 307,
+      "rate": 0.64
+    },
+    {
+      "week": 11,
+      "licensed": 480,
+      "active": 305,
+      "rate": 0.635
+    },
+    {
+      "week": 12,
+      "licensed": 480,
+      "active": 311,
+      "rate": 0.648
+    },
+    {
+      "week": 13,
+      "licensed": 480,
+      "active": 304,
+      "rate": 0.633
+    },
+    {
+      "week": 14,
+      "licensed": 480,
+      "active": 305,
+      "rate": 0.635
+    },
+    {
+      "week": 15,
+      "licensed": 480,
+      "active": 301,
+      "rate": 0.627
+    },
+    {
+      "week": 16,
+      "licensed": 480,
+      "active": 308,
+      "rate": 0.642
+    }
+  ],
+  "funnel": [
+    {
+      "stage": "Licensed",
+      "users": 480,
+      "share_of_licensed": 1.0
+    },
+    {
+      "stage": "Activated",
+      "users": 325,
+      "share_of_licensed": 0.677
+    },
+    {
+      "stage": "Weekly active",
+      "users": 308,
+      "share_of_licensed": 0.642
+    },
+    {
+      "stage": "Habitual",
+      "users": 251,
+      "share_of_licensed": 0.523
+    }
+  ],
+  "training_effect": {
+    "department": "Finance and compliance",
+    "groups": [
+      {
+        "grp": "Trained",
+        "people": 93,
+        "before": 0.218,
+        "after": 0.731
+      },
+      {
+        "grp": "Not trained",
+        "people": 15,
+        "before": 0.15,
+        "after": 0.45
+      }
+    ],
+    "lift": 0.213
+  },
+  "depth": [
+    {
+      "department": "Client services",
+      "active_person_weeks": 275,
+      "median_actions": 5.0,
+      "mean_apps": 3.19
+    },
+    {
+      "department": "Finance and compliance",
+      "active_person_weeks": 351,
+      "median_actions": 5.0,
+      "mean_apps": 3.23
+    },
+    {
+      "department": "Operations",
+      "active_person_weeks": 326,
+      "median_actions": 5.0,
+      "mean_apps": 3.36
+    },
+    {
+      "department": "Technology",
+      "active_person_weeks": 266,
+      "median_actions": 5.0,
+      "mean_apps": 3.14
+    }
+  ],
+  "retention": [
+    {
+      "department": "All departments",
+      "habitual_week8": 215,
+      "still_habitual": 143,
+      "retained": 0.665
+    },
+    {
+      "department": "Client services",
+      "habitual_week8": 56,
+      "still_habitual": 25,
+      "retained": 0.446
+    },
+    {
+      "department": "Finance and compliance",
+      "habitual_week8": 31,
+      "still_habitual": 27,
+      "retained": 0.871
+    },
+    {
+      "department": "Operations",
+      "habitual_week8": 58,
+      "still_habitual": 31,
+      "retained": 0.534
+    },
+    {
+      "department": "Technology",
+      "habitual_week8": 70,
+      "still_habitual": 60,
+      "retained": 0.857
+    }
+  ],
+  "champion_reach": {
+    "department": "Finance and compliance",
+    "colleagues": 108,
+    "reached": 65,
+    "reach": 0.602
+  },
+  "time_saved": {
+    "responses": 179,
+    "licensed": 480,
+    "recent_user_responses": 170,
+    "p25_minutes": 25.25,
+    "median_minutes": 40.0,
+    "p75_minutes": 72.75,
+    "mean_satisfaction": 3.95,
+    "avg_weekly_active_last_4": 304.5
+  }
+}

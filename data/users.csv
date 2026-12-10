@@ -1,151 +1,481 @@
-user_id,team,is_champion
-U001,Finance,1
-U002,Finance,1
-U003,Finance,0
-U004,Finance,0
-U005,Finance,0
-U006,Finance,0
-U007,Finance,0
-U008,Finance,0
-U009,Finance,0
-U010,Finance,0
-U011,Finance,0
-U012,Finance,0
-U013,Finance,0
-U014,Finance,0
-U015,Finance,0
-U016,Finance,0
-U017,Finance,0
-U018,Finance,0
-U019,Finance,0
-U020,Finance,0
-U021,Finance,0
-U022,Finance,0
-U023,Finance,0
-U024,Finance,0
-U025,Finance,0
-U026,Finance,0
-U027,Finance,0
-U028,Finance,0
-U029,Finance,0
-U030,Finance,0
-U031,Compliance,1
-U032,Compliance,1
-U033,Compliance,0
-U034,Compliance,0
-U035,Compliance,0
-U036,Compliance,0
-U037,Compliance,0
-U038,Compliance,0
-U039,Compliance,0
-U040,Compliance,0
-U041,Compliance,0
-U042,Compliance,0
-U043,Compliance,0
-U044,Compliance,0
-U045,Compliance,0
-U046,Compliance,0
-U047,Compliance,0
-U048,Compliance,0
-U049,Compliance,0
-U050,Compliance,0
-U051,Compliance,0
-U052,Compliance,0
-U053,Compliance,0
-U054,Compliance,0
-U055,Compliance,0
-U056,Operations,1
-U057,Operations,1
-U058,Operations,0
-U059,Operations,0
-U060,Operations,0
-U061,Operations,0
-U062,Operations,0
-U063,Operations,0
-U064,Operations,0
-U065,Operations,0
-U066,Operations,0
-U067,Operations,0
-U068,Operations,0
-U069,Operations,0
-U070,Operations,0
-U071,Operations,0
-U072,Operations,0
-U073,Operations,0
-U074,Operations,0
-U075,Operations,0
-U076,Operations,0
-U077,Operations,0
-U078,Operations,0
-U079,Operations,0
-U080,Operations,0
-U081,Operations,0
-U082,Operations,0
-U083,Operations,0
-U084,Operations,0
-U085,Operations,0
-U086,Operations,0
-U087,Operations,0
-U088,Operations,0
-U089,Operations,0
-U090,Operations,0
-U091,Operations,0
-U092,Operations,0
-U093,Operations,0
-U094,Operations,0
-U095,Operations,0
-U096,Client Services,1
-U097,Client Services,1
-U098,Client Services,0
-U099,Client Services,0
-U100,Client Services,0
-U101,Client Services,0
-U102,Client Services,0
-U103,Client Services,0
-U104,Client Services,0
-U105,Client Services,0
-U106,Client Services,0
-U107,Client Services,0
-U108,Client Services,0
-U109,Client Services,0
-U110,Client Services,0
-U111,Client Services,0
-U112,Client Services,0
-U113,Client Services,0
-U114,Client Services,0
-U115,Client Services,0
-U116,Client Services,0
-U117,Client Services,0
-U118,Client Services,0
-U119,Client Services,0
-U120,Client Services,0
-U121,Client Services,0
-U122,Client Services,0
-U123,Client Services,0
-U124,Client Services,0
-U125,Client Services,0
-U126,Client Services,0
-U127,Client Services,0
-U128,Client Services,0
-U129,Client Services,0
-U130,Client Services,0
-U131,Marketing,1
-U132,Marketing,1
-U133,Marketing,0
-U134,Marketing,0
-U135,Marketing,0
-U136,Marketing,0
-U137,Marketing,0
-U138,Marketing,0
-U139,Marketing,0
-U140,Marketing,0
-U141,Marketing,0
-U142,Marketing,0
-U143,Marketing,0
-U144,Marketing,0
-U145,Marketing,0
-U146,Marketing,0
-U147,Marketing,0
-U148,Marketing,0
-U149,Marketing,0
-U150,Marketing,0
+user_id,department,team,licensed_week,champion_from_week,trained_week,champion_led_training
+U0001,Technology,TEC-01,1,1,,
+U0002,Technology,TEC-02,1,1,,
+U0003,Technology,TEC-03,1,1,,
+U0004,Technology,TEC-04,1,1,3,
+U0005,Technology,TEC-05,1,1,,
+U0006,Technology,TEC-06,1,1,,
+U0007,Technology,TEC-07,1,1,,
+U0008,Technology,TEC-08,1,1,2,
+U0009,Technology,TEC-01,1,,2,
+U0010,Technology,TEC-02,1,,3,
+U0011,Technology,TEC-03,1,,3,
+U0012,Technology,TEC-04,1,,,
+U0013,Technology,TEC-05,1,,,
+U0014,Technology,TEC-06,1,,,
+U0015,Technology,TEC-07,1,,,
+U0016,Technology,TEC-08,1,,,
+U0017,Technology,TEC-01,1,,,
+U0018,Technology,TEC-02,1,,,
+U0019,Technology,TEC-03,1,,,
+U0020,Technology,TEC-04,1,,,
+U0021,Technology,TEC-05,1,,,
+U0022,Technology,TEC-06,1,,3,
+U0023,Technology,TEC-07,1,,,
+U0024,Technology,TEC-08,1,,,
+U0025,Technology,TEC-01,1,,2,
+U0026,Technology,TEC-02,1,,3,
+U0027,Technology,TEC-03,1,,,
+U0028,Technology,TEC-04,1,,2,
+U0029,Technology,TEC-05,1,,3,
+U0030,Technology,TEC-06,1,,,
+U0031,Technology,TEC-07,1,,,
+U0032,Technology,TEC-08,1,,2,
+U0033,Technology,TEC-01,1,,,
+U0034,Technology,TEC-02,1,,3,
+U0035,Technology,TEC-03,1,,,
+U0036,Technology,TEC-04,1,,3,
+U0037,Technology,TEC-05,1,,,
+U0038,Technology,TEC-06,1,,2,
+U0039,Technology,TEC-07,1,,,
+U0040,Technology,TEC-08,1,,,
+U0041,Technology,TEC-01,1,,2,
+U0042,Technology,TEC-02,1,,2,
+U0043,Technology,TEC-03,1,,,
+U0044,Technology,TEC-04,1,,,
+U0045,Technology,TEC-05,1,,,
+U0046,Technology,TEC-06,1,,3,
+U0047,Technology,TEC-07,1,,,
+U0048,Technology,TEC-08,1,,,
+U0049,Technology,TEC-01,1,,3,
+U0050,Technology,TEC-02,1,,,
+U0051,Technology,TEC-03,1,,3,
+U0052,Technology,TEC-04,1,,,
+U0053,Technology,TEC-05,1,,,
+U0054,Technology,TEC-06,1,,,
+U0055,Technology,TEC-07,1,,2,
+U0056,Technology,TEC-08,1,,,
+U0057,Technology,TEC-01,1,,,
+U0058,Technology,TEC-02,1,,,
+U0059,Technology,TEC-03,1,,3,
+U0060,Technology,TEC-04,1,,,
+U0061,Technology,TEC-05,1,,,
+U0062,Technology,TEC-06,1,,,
+U0063,Technology,TEC-07,1,,,
+U0064,Technology,TEC-08,1,,,
+U0065,Technology,TEC-01,1,,,
+U0066,Technology,TEC-02,1,,,
+U0067,Technology,TEC-03,1,,2,
+U0068,Technology,TEC-04,1,,,
+U0069,Technology,TEC-05,1,,,
+U0070,Technology,TEC-06,1,,,
+U0071,Technology,TEC-07,1,,,
+U0072,Technology,TEC-08,1,,,
+U0073,Technology,TEC-01,1,,,
+U0074,Technology,TEC-02,1,,,
+U0075,Technology,TEC-03,1,,,
+U0076,Technology,TEC-04,1,,2,
+U0077,Technology,TEC-05,1,,,
+U0078,Technology,TEC-06,1,,3,
+U0079,Technology,TEC-07,1,,2,
+U0080,Technology,TEC-08,1,,,
+U0081,Operations,OPE-01,1,1,,
+U0082,Operations,OPE-02,1,1,3,
+U0083,Operations,OPE-03,1,1,3,
+U0084,Operations,OPE-04,1,1,,
+U0085,Operations,OPE-05,1,1,3,
+U0086,Operations,OPE-06,1,1,3,
+U0087,Operations,OPE-07,1,1,,
+U0088,Operations,OPE-08,1,1,,
+U0089,Operations,OPE-09,1,1,,
+U0090,Operations,OPE-10,1,1,2,
+U0091,Operations,OPE-11,1,1,,
+U0092,Operations,OPE-12,1,1,,
+U0093,Operations,OPE-13,1,1,,
+U0094,Operations,OPE-14,1,1,,
+U0095,Operations,OPE-01,1,,,
+U0096,Operations,OPE-02,1,,,
+U0097,Operations,OPE-03,1,,,
+U0098,Operations,OPE-04,1,,,
+U0099,Operations,OPE-05,1,,2,
+U0100,Operations,OPE-06,1,,2,
+U0101,Operations,OPE-07,1,,,
+U0102,Operations,OPE-08,1,,,
+U0103,Operations,OPE-09,1,,,
+U0104,Operations,OPE-10,1,,2,
+U0105,Operations,OPE-11,1,,,
+U0106,Operations,OPE-12,1,,,
+U0107,Operations,OPE-13,1,,,
+U0108,Operations,OPE-14,1,,,
+U0109,Operations,OPE-01,1,,3,
+U0110,Operations,OPE-02,1,,2,
+U0111,Operations,OPE-03,1,,,
+U0112,Operations,OPE-04,1,,,
+U0113,Operations,OPE-05,1,,,
+U0114,Operations,OPE-06,1,,,
+U0115,Operations,OPE-07,1,,,
+U0116,Operations,OPE-08,1,,,
+U0117,Operations,OPE-09,1,,3,
+U0118,Operations,OPE-10,1,,,
+U0119,Operations,OPE-11,1,,,
+U0120,Operations,OPE-12,1,,,
+U0121,Operations,OPE-13,1,,,
+U0122,Operations,OPE-14,1,,,
+U0123,Operations,OPE-01,1,,,
+U0124,Operations,OPE-02,1,,,
+U0125,Operations,OPE-03,1,,,
+U0126,Operations,OPE-04,1,,,
+U0127,Operations,OPE-05,1,,3,
+U0128,Operations,OPE-06,1,,2,
+U0129,Operations,OPE-07,1,,,
+U0130,Operations,OPE-08,1,,,
+U0131,Operations,OPE-09,1,,,
+U0132,Operations,OPE-10,1,,3,
+U0133,Operations,OPE-11,1,,3,
+U0134,Operations,OPE-12,1,,2,
+U0135,Operations,OPE-13,1,,3,
+U0136,Operations,OPE-14,1,,,
+U0137,Operations,OPE-01,1,,,
+U0138,Operations,OPE-02,1,,3,
+U0139,Operations,OPE-03,1,,3,
+U0140,Operations,OPE-04,1,,,
+U0141,Operations,OPE-05,1,,,
+U0142,Operations,OPE-06,1,,3,
+U0143,Operations,OPE-07,1,,,
+U0144,Operations,OPE-08,1,,,
+U0145,Operations,OPE-09,1,,3,
+U0146,Operations,OPE-10,1,,,
+U0147,Operations,OPE-11,1,,3,
+U0148,Operations,OPE-12,1,,,
+U0149,Operations,OPE-13,1,,,
+U0150,Operations,OPE-14,1,,,
+U0151,Operations,OPE-01,1,,3,
+U0152,Operations,OPE-02,1,,,
+U0153,Operations,OPE-03,1,,,
+U0154,Operations,OPE-04,1,,,
+U0155,Operations,OPE-05,1,,,
+U0156,Operations,OPE-06,1,,,
+U0157,Operations,OPE-07,1,,,
+U0158,Operations,OPE-08,1,,,
+U0159,Operations,OPE-09,1,,,
+U0160,Operations,OPE-10,1,,,
+U0161,Operations,OPE-11,1,,,
+U0162,Operations,OPE-12,1,,,
+U0163,Operations,OPE-13,1,,,
+U0164,Operations,OPE-14,1,,2,
+U0165,Operations,OPE-01,1,,,
+U0166,Operations,OPE-02,1,,,
+U0167,Operations,OPE-03,1,,2,
+U0168,Operations,OPE-04,1,,,
+U0169,Operations,OPE-05,1,,,
+U0170,Operations,OPE-06,1,,3,
+U0171,Operations,OPE-07,1,,,
+U0172,Operations,OPE-08,1,,,
+U0173,Operations,OPE-09,1,,,
+U0174,Operations,OPE-10,1,,,
+U0175,Operations,OPE-11,1,,,
+U0176,Operations,OPE-12,1,,,
+U0177,Operations,OPE-13,1,,3,
+U0178,Operations,OPE-14,1,,,
+U0179,Operations,OPE-01,1,,,
+U0180,Operations,OPE-02,1,,2,
+U0181,Operations,OPE-03,1,,,
+U0182,Operations,OPE-04,1,,,
+U0183,Operations,OPE-05,1,,2,
+U0184,Operations,OPE-06,1,,,
+U0185,Operations,OPE-07,1,,3,
+U0186,Operations,OPE-08,1,,,
+U0187,Operations,OPE-09,1,,,
+U0188,Operations,OPE-10,1,,3,
+U0189,Operations,OPE-11,1,,,
+U0190,Operations,OPE-12,1,,,
+U0191,Operations,OPE-13,1,,2,
+U0192,Operations,OPE-14,1,,2,
+U0193,Operations,OPE-01,1,,3,
+U0194,Operations,OPE-02,1,,,
+U0195,Operations,OPE-03,1,,,
+U0196,Operations,OPE-04,1,,3,
+U0197,Operations,OPE-05,1,,,
+U0198,Operations,OPE-06,1,,,
+U0199,Operations,OPE-07,1,,,
+U0200,Operations,OPE-08,1,,,
+U0201,Operations,OPE-09,1,,,
+U0202,Operations,OPE-10,1,,,
+U0203,Operations,OPE-11,1,,,
+U0204,Operations,OPE-12,1,,3,
+U0205,Operations,OPE-13,1,,,
+U0206,Operations,OPE-14,1,,2,
+U0207,Operations,OPE-01,1,,,
+U0208,Operations,OPE-02,1,,,
+U0209,Operations,OPE-03,1,,,
+U0210,Operations,OPE-04,1,,,
+U0211,Operations,OPE-05,1,,,
+U0212,Operations,OPE-06,1,,,
+U0213,Operations,OPE-07,1,,,
+U0214,Operations,OPE-08,1,,,
+U0215,Operations,OPE-09,1,,,
+U0216,Operations,OPE-10,1,,3,
+U0217,Operations,OPE-11,1,,3,
+U0218,Operations,OPE-12,1,,3,
+U0219,Operations,OPE-13,1,,3,
+U0220,Operations,OPE-14,1,,,
+U0221,Client services,CLI-01,1,1,,
+U0222,Client services,CLI-02,1,1,3,
+U0223,Client services,CLI-03,1,1,3,
+U0224,Client services,CLI-04,1,1,3,
+U0225,Client services,CLI-05,1,1,,
+U0226,Client services,CLI-06,1,1,,
+U0227,Client services,CLI-07,1,1,,
+U0228,Client services,CLI-08,1,1,,
+U0229,Client services,CLI-09,1,1,,
+U0230,Client services,CLI-10,1,1,,
+U0231,Client services,CLI-11,1,1,2,
+U0232,Client services,CLI-12,1,1,2,
+U0233,Client services,CLI-13,1,1,,
+U0234,Client services,CLI-14,1,1,3,
+U0235,Client services,CLI-01,1,,,
+U0236,Client services,CLI-02,1,,,
+U0237,Client services,CLI-03,1,,,
+U0238,Client services,CLI-04,1,,3,
+U0239,Client services,CLI-05,1,,,
+U0240,Client services,CLI-06,1,,,
+U0241,Client services,CLI-07,1,,,
+U0242,Client services,CLI-08,1,,,
+U0243,Client services,CLI-09,1,,,
+U0244,Client services,CLI-10,1,,,
+U0245,Client services,CLI-11,1,,2,
+U0246,Client services,CLI-12,1,,,
+U0247,Client services,CLI-13,1,,,
+U0248,Client services,CLI-14,1,,,
+U0249,Client services,CLI-01,1,,2,
+U0250,Client services,CLI-02,1,,,
+U0251,Client services,CLI-03,1,,3,
+U0252,Client services,CLI-04,1,,,
+U0253,Client services,CLI-05,1,,,
+U0254,Client services,CLI-06,1,,,
+U0255,Client services,CLI-07,1,,2,
+U0256,Client services,CLI-08,1,,,
+U0257,Client services,CLI-09,1,,,
+U0258,Client services,CLI-10,1,,3,
+U0259,Client services,CLI-11,1,,,
+U0260,Client services,CLI-12,1,,,
+U0261,Client services,CLI-13,1,,,
+U0262,Client services,CLI-14,1,,,
+U0263,Client services,CLI-01,1,,2,
+U0264,Client services,CLI-02,1,,2,
+U0265,Client services,CLI-03,1,,3,
+U0266,Client services,CLI-04,1,,,
+U0267,Client services,CLI-05,1,,3,
+U0268,Client services,CLI-06,1,,2,
+U0269,Client services,CLI-07,1,,,
+U0270,Client services,CLI-08,1,,,
+U0271,Client services,CLI-09,1,,,
+U0272,Client services,CLI-10,1,,,
+U0273,Client services,CLI-11,1,,,
+U0274,Client services,CLI-12,1,,3,
+U0275,Client services,CLI-13,1,,,
+U0276,Client services,CLI-14,1,,3,
+U0277,Client services,CLI-01,1,,,
+U0278,Client services,CLI-02,1,,3,
+U0279,Client services,CLI-03,1,,,
+U0280,Client services,CLI-04,1,,2,
+U0281,Client services,CLI-05,1,,,
+U0282,Client services,CLI-06,1,,,
+U0283,Client services,CLI-07,1,,2,
+U0284,Client services,CLI-08,1,,,
+U0285,Client services,CLI-09,1,,,
+U0286,Client services,CLI-10,1,,,
+U0287,Client services,CLI-11,1,,,
+U0288,Client services,CLI-12,1,,,
+U0289,Client services,CLI-13,1,,2,
+U0290,Client services,CLI-14,1,,,
+U0291,Client services,CLI-01,1,,,
+U0292,Client services,CLI-02,1,,,
+U0293,Client services,CLI-03,1,,3,
+U0294,Client services,CLI-04,1,,,
+U0295,Client services,CLI-05,1,,,
+U0296,Client services,CLI-06,1,,,
+U0297,Client services,CLI-07,1,,,
+U0298,Client services,CLI-08,1,,2,
+U0299,Client services,CLI-09,1,,,
+U0300,Client services,CLI-10,1,,,
+U0301,Client services,CLI-11,1,,,
+U0302,Client services,CLI-12,1,,,
+U0303,Client services,CLI-13,1,,,
+U0304,Client services,CLI-14,1,,,
+U0305,Client services,CLI-01,1,,3,
+U0306,Client services,CLI-02,1,,,
+U0307,Client services,CLI-03,1,,,
+U0308,Client services,CLI-04,1,,,
+U0309,Client services,CLI-05,1,,,
+U0310,Client services,CLI-06,1,,,
+U0311,Client services,CLI-07,1,,,
+U0312,Client services,CLI-08,1,,,
+U0313,Client services,CLI-09,1,,,
+U0314,Client services,CLI-10,1,,3,
+U0315,Client services,CLI-11,1,,3,
+U0316,Client services,CLI-12,1,,,
+U0317,Client services,CLI-13,1,,,
+U0318,Client services,CLI-14,1,,,
+U0319,Client services,CLI-01,1,,2,
+U0320,Client services,CLI-02,1,,2,
+U0321,Client services,CLI-03,1,,3,
+U0322,Client services,CLI-04,1,,,
+U0323,Client services,CLI-05,1,,,
+U0324,Client services,CLI-06,1,,,
+U0325,Client services,CLI-07,1,,,
+U0326,Client services,CLI-08,1,,,
+U0327,Client services,CLI-09,1,,,
+U0328,Client services,CLI-10,1,,,
+U0329,Client services,CLI-11,1,,,
+U0330,Client services,CLI-12,1,,,
+U0331,Client services,CLI-13,1,,2,
+U0332,Client services,CLI-14,1,,,
+U0333,Client services,CLI-01,1,,,
+U0334,Client services,CLI-02,1,,,
+U0335,Client services,CLI-03,1,,,
+U0336,Client services,CLI-04,1,,,
+U0337,Client services,CLI-05,1,,,
+U0338,Client services,CLI-06,1,,,
+U0339,Client services,CLI-07,1,,,
+U0340,Client services,CLI-08,1,,3,
+U0341,Client services,CLI-09,1,,,
+U0342,Client services,CLI-10,1,,2,
+U0343,Client services,CLI-11,1,,,
+U0344,Client services,CLI-12,1,,,
+U0345,Client services,CLI-13,1,,,
+U0346,Client services,CLI-14,1,,3,
+U0347,Client services,CLI-01,1,,,
+U0348,Client services,CLI-02,1,,2,
+U0349,Client services,CLI-03,1,,,
+U0350,Client services,CLI-04,1,,,
+U0351,Client services,CLI-05,1,,2,
+U0352,Client services,CLI-06,1,,,
+U0353,Client services,CLI-07,1,,,
+U0354,Client services,CLI-08,1,,,
+U0355,Client services,CLI-09,1,,,
+U0356,Client services,CLI-10,1,,3,
+U0357,Client services,CLI-11,1,,,
+U0358,Client services,CLI-12,1,,3,
+U0359,Client services,CLI-13,1,,2,
+U0360,Client services,CLI-14,1,,3,
+U0361,Finance and compliance,FIN-01,1,6,7,1
+U0362,Finance and compliance,FIN-02,1,6,6,0
+U0363,Finance and compliance,FIN-03,1,6,7,1
+U0364,Finance and compliance,FIN-04,1,6,6,0
+U0365,Finance and compliance,FIN-05,1,6,6,1
+U0366,Finance and compliance,FIN-06,1,6,7,1
+U0367,Finance and compliance,FIN-07,1,6,7,0
+U0368,Finance and compliance,FIN-08,1,6,,0
+U0369,Finance and compliance,FIN-09,1,6,6,0
+U0370,Finance and compliance,FIN-10,1,6,,0
+U0371,Finance and compliance,FIN-11,1,6,7,1
+U0372,Finance and compliance,FIN-12,1,6,6,1
+U0373,Finance and compliance,FIN-01,1,,6,1
+U0374,Finance and compliance,FIN-02,1,,7,0
+U0375,Finance and compliance,FIN-03,1,,7,1
+U0376,Finance and compliance,FIN-04,1,,,0
+U0377,Finance and compliance,FIN-05,1,,7,1
+U0378,Finance and compliance,FIN-06,1,,7,1
+U0379,Finance and compliance,FIN-07,1,,6,0
+U0380,Finance and compliance,FIN-08,1,,7,1
+U0381,Finance and compliance,FIN-09,1,,,0
+U0382,Finance and compliance,FIN-10,1,,6,1
+U0383,Finance and compliance,FIN-11,1,,7,1
+U0384,Finance and compliance,FIN-12,1,,7,1
+U0385,Finance and compliance,FIN-01,1,,6,1
+U0386,Finance and compliance,FIN-02,1,,,0
+U0387,Finance and compliance,FIN-03,1,,7,1
+U0388,Finance and compliance,FIN-04,1,,6,0
+U0389,Finance and compliance,FIN-05,1,,7,1
+U0390,Finance and compliance,FIN-06,1,,6,1
+U0391,Finance and compliance,FIN-07,1,,7,0
+U0392,Finance and compliance,FIN-08,1,,,0
+U0393,Finance and compliance,FIN-09,1,,7,0
+U0394,Finance and compliance,FIN-10,1,,6,1
+U0395,Finance and compliance,FIN-11,1,,6,1
+U0396,Finance and compliance,FIN-12,1,,7,1
+U0397,Finance and compliance,FIN-01,1,,7,1
+U0398,Finance and compliance,FIN-02,1,,7,0
+U0399,Finance and compliance,FIN-03,1,,6,1
+U0400,Finance and compliance,FIN-04,1,,6,0
+U0401,Finance and compliance,FIN-05,1,,6,1
+U0402,Finance and compliance,FIN-06,1,,6,1
+U0403,Finance and compliance,FIN-07,1,,7,0
+U0404,Finance and compliance,FIN-08,1,,6,1
+U0405,Finance and compliance,FIN-09,1,,,0
+U0406,Finance and compliance,FIN-10,1,,7,1
+U0407,Finance and compliance,FIN-11,1,,,0
+U0408,Finance and compliance,FIN-12,1,,6,1
+U0409,Finance and compliance,FIN-01,1,,6,1
+U0410,Finance and compliance,FIN-02,1,,,0
+U0411,Finance and compliance,FIN-03,1,,7,1
+U0412,Finance and compliance,FIN-04,1,,7,0
+U0413,Finance and compliance,FIN-05,1,,6,1
+U0414,Finance and compliance,FIN-06,1,,,0
+U0415,Finance and compliance,FIN-07,1,,7,0
+U0416,Finance and compliance,FIN-08,1,,,0
+U0417,Finance and compliance,FIN-09,1,,7,0
+U0418,Finance and compliance,FIN-10,1,,6,1
+U0419,Finance and compliance,FIN-11,1,,6,1
+U0420,Finance and compliance,FIN-12,1,,6,1
+U0421,Finance and compliance,FIN-01,1,,6,1
+U0422,Finance and compliance,FIN-02,1,,7,0
+U0423,Finance and compliance,FIN-03,1,,6,1
+U0424,Finance and compliance,FIN-04,1,,,0
+U0425,Finance and compliance,FIN-05,1,,6,1
+U0426,Finance and compliance,FIN-06,1,,7,1
+U0427,Finance and compliance,FIN-07,1,,7,0
+U0428,Finance and compliance,FIN-08,1,,7,1
+U0429,Finance and compliance,FIN-09,1,,,0
+U0430,Finance and compliance,FIN-10,1,,6,1
+U0431,Finance and compliance,FIN-11,1,,7,1
+U0432,Finance and compliance,FIN-12,1,,7,1
+U0433,Finance and compliance,FIN-01,1,,7,1
+U0434,Finance and compliance,FIN-02,1,,6,0
+U0435,Finance and compliance,FIN-03,1,,7,1
+U0436,Finance and compliance,FIN-04,1,,7,0
+U0437,Finance and compliance,FIN-05,1,,7,1
+U0438,Finance and compliance,FIN-06,1,,6,1
+U0439,Finance and compliance,FIN-07,1,,6,0
+U0440,Finance and compliance,FIN-08,1,,7,1
+U0441,Finance and compliance,FIN-09,1,,7,0
+U0442,Finance and compliance,FIN-10,1,,7,1
+U0443,Finance and compliance,FIN-11,1,,6,1
+U0444,Finance and compliance,FIN-12,1,,7,1
+U0445,Finance and compliance,FIN-01,1,,6,1
+U0446,Finance and compliance,FIN-02,1,,7,0
+U0447,Finance and compliance,FIN-03,1,,6,1
+U0448,Finance and compliance,FIN-04,1,,6,0
+U0449,Finance and compliance,FIN-05,1,,7,1
+U0450,Finance and compliance,FIN-06,1,,,0
+U0451,Finance and compliance,FIN-07,1,,7,0
+U0452,Finance and compliance,FIN-08,1,,7,1
+U0453,Finance and compliance,FIN-09,1,,,0
+U0454,Finance and compliance,FIN-10,1,,6,1
+U0455,Finance and compliance,FIN-11,1,,7,1
+U0456,Finance and compliance,FIN-12,1,,6,1
+U0457,Finance and compliance,FIN-01,1,,6,1
+U0458,Finance and compliance,FIN-02,1,,7,0
+U0459,Finance and compliance,FIN-03,1,,6,1
+U0460,Finance and compliance,FIN-04,1,,7,0
+U0461,Finance and compliance,FIN-05,1,,7,1
+U0462,Finance and compliance,FIN-06,1,,6,1
+U0463,Finance and compliance,FIN-07,1,,6,0
+U0464,Finance and compliance,FIN-08,1,,,0
+U0465,Finance and compliance,FIN-09,1,,6,0
+U0466,Finance and compliance,FIN-10,1,,6,1
+U0467,Finance and compliance,FIN-11,1,,7,1
+U0468,Finance and compliance,FIN-12,1,,6,1
+U0469,Finance and compliance,FIN-01,1,,6,1
+U0470,Finance and compliance,FIN-02,1,,6,0
+U0471,Finance and compliance,FIN-03,1,,7,1
+U0472,Finance and compliance,FIN-04,1,,6,0
+U0473,Finance and compliance,FIN-05,1,,6,1
+U0474,Finance and compliance,FIN-06,1,,7,1
+U0475,Finance and compliance,FIN-07,1,,6,0
+U0476,Finance and compliance,FIN-08,1,,7,1
+U0477,Finance and compliance,FIN-09,1,,7,0
+U0478,Finance and compliance,FIN-10,1,,,0
+U0479,Finance and compliance,FIN-11,1,,6,1
+U0480,Finance and compliance,FIN-12,1,,7,1

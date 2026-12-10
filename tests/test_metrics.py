@@ -1,98 +1,120 @@
-"""Each SQL metric is recomputed here in plain Python from the CSVs.
-If the SQL and the Python disagree, one of them is wrong."""
+"""Every metric checked against a four-person dataset small enough to work out by hand."""
+
 import csv
-import statistics
-import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
-from build import run_all  # noqa: E402
+import pytest
 
-PILOT = {"Finance", "Compliance"}
+from adoption.metrics import compute
 
-
-def read(name):
-    with (ROOT / "data" / f"{name}.csv").open(newline="") as f:
-        return list(csv.DictReader(f))
+FC = "Finance and compliance"
 
 
-USERS = {u["user_id"]: u for u in read("users")}
-USAGE = [{**r, "week_no": int(r["week_no"]), "regular": int(r["active_days"]) >= 2} for r in read("usage_weekly")]
-SESSIONS = {s["session_id"]: s for s in read("training_sessions")}
-ATTENDANCE = read("training_attendance")
-SURVEY = [int(r["minutes_saved_per_week"]) for r in read("survey_time_saved")]
-M = run_all()
+def write(path: Path, rows: list[dict]) -> None:
+    with path.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
 
 
-def pct(part, whole):
-    return round(100.0 * part / whole, 1)
+@pytest.fixture(scope="module")
+def m(tmp_path_factory) -> dict:
+    d = tmp_path_factory.mktemp("data")
+    users = [
+        # id, department, trained week, champion from week, champion-led training
+        ("U1", FC, 6, "", 1),  # trained, in a session a champion led
+        ("U2", FC, "", "", 0),  # not trained: the comparison group
+        ("U3", "Technology", "", "", ""),
+        ("U4", FC, "", 6, 0),  # a champion: left out of the training comparison
+    ]
+    write(
+        d / "users.csv",
+        [
+            {
+                "user_id": u,
+                "department": dep,
+                "team": "T1",
+                "licensed_week": 1,
+                "champion_from_week": ch,
+                "trained_week": tw,
+                "champion_led_training": led,
+            }
+            for u, dep, tw, ch, led in users
+        ],
+    )
+    weeks = {
+        "U1": [2, 3, 10, 11, 12, 13],  # before 2/4, after 4/4
+        "U2": [2, 10],  # before 1/4, after 1/4
+        "U3": list(range(1, 17)),  # every week
+        "U4": [6, 7, 8, 14],  # habitual at week 8, not by week 16
+    }
+    write(
+        d / "activity.csv",
+        [
+            {"user_id": u, "week": w, "app": "Chat", "actions": 2}
+            for u, ws in weeks.items()
+            for w in ws
+        ],
+    )
+    write(
+        d / "survey.csv",
+        [
+            {"user_id": u, "week": 12, "minutes_saved_per_week": mins, "satisfaction": 4}
+            for u, mins in (("U1", 30), ("U2", 60), ("U3", 90), ("U4", 0))
+        ],
+    )
+    return compute(d)
 
 
-def rate(rows):
-    return pct(sum(r["regular"] for r in rows), len(rows))
+def test_weekly_active_rate_counts_unused_licences(m):
+    week1 = m["weekly_active_total"][0]
+    assert (week1["licensed"], week1["active"], week1["rate"]) == (4, 1, 0.25)
+    fc_week2 = next(
+        r for r in m["weekly_active_by_department"] if r["week"] == 2 and r["department"] == FC
+    )
+    assert (fc_week2["licensed"], fc_week2["active"]) == (3, 2)
 
 
-def test_weekly_rate_by_group():
-    for row in M["weekly_rate_by_group"]:
-        pilot = row["grp"] == "Pilot teams"
-        rows = [r for r in USAGE if r["week_no"] == row["week_no"]
-                and (USERS[r["user_id"]]["team"] in PILOT) == pilot]
-        assert row["users"] == len(rows)
-        assert row["regular_pct"] == rate(rows)
-    assert len(M["weekly_rate_by_group"]) == 24
+def test_funnel_stages(m):
+    assert [(r["stage"], r["users"]) for r in m["funnel"]] == [
+        ("Licensed", 4),
+        ("Activated", 3),  # U1, U2 in week 2 and U3 in week 1; U4 not until week 6
+        ("Weekly active", 1),  # only U3 in week 16
+        ("Habitual", 1),  # U3; U1 used it once in weeks 13-16
+    ]
 
 
-def test_final_week_rate_by_team():
-    for row in M["final_week_rate_by_team"]:
-        rows = [r for r in USAGE if r["week_no"] == 12 and USERS[r["user_id"]]["team"] == row["team"]]
-        assert row["regular_pct"] == rate(rows)
-    assert sum(r["users"] for r in M["final_week_rate_by_team"]) == len(USERS) == 150
+def test_training_effect_is_change_minus_comparison_change(m):
+    groups = {g["grp"]: g for g in m["training_effect"]["groups"]}
+    assert (groups["Trained"]["before"], groups["Trained"]["after"]) == (0.5, 1.0)
+    assert (groups["Not trained"]["before"], groups["Not trained"]["after"]) == (0.25, 0.25)
+    assert groups["Trained"]["people"] == 1 and groups["Not trained"]["people"] == 1  # no U4
+    assert m["training_effect"]["lift"] == 0.5
 
 
-def test_pilot_before_after():
-    pilot = [r for r in USAGE if USERS[r["user_id"]]["team"] in PILOT]
-    got = M["pilot_before_after"][0]
-    assert got["baseline_pct"] == rate([r for r in pilot if r["week_no"] <= 4])
-    assert got["week12_pct"] == rate([r for r in pilot if r["week_no"] == 12])
+def test_time_saved_uses_recent_users_and_quartiles(m):
+    t = m["time_saved"]
+    # U4 was not active in weeks 9-12, so their 0 is not counted
+    assert t["recent_user_responses"] == 3
+    assert (t["p25_minutes"], t["median_minutes"]) == (45, 60)
+    assert t["avg_weekly_active_last_4"] == 1.5  # weeks 13-16: 2, 2, 1, 1
+    # 45 x 1.5 / 60 = 1.1 -> 1; 60 x 1.5 / 60 = 1.5 -> 2
+    assert m["headline"]["hours_saved_per_week"] == {"low": 1, "mid": 2}
 
 
-def test_retention():
-    w8 = {r["user_id"] for r in USAGE if r["week_no"] == 8 and r["regular"]}
-    w12 = {r["user_id"] for r in USAGE if r["week_no"] == 12 and r["regular"]}
-    got = M["retention_week8_to_12"][0]
-    assert got["regular_week8"] == len(w8)
-    assert got["still_regular_week12"] == len(w8 & w12)
-    assert got["retained_pct"] == pct(len(w8 & w12), len(w8))
+def test_retention_counts_who_was_habitual_at_week_8_and_still_is(m):
+    r = {row["department"]: row for row in m["retention"]}
+    # habitual at week 8: U3 (every week) and U4 (6, 7, 8). Still habitual at 16: U3 only
+    total = r["All departments"]
+    assert (total["habitual_week8"], total["still_habitual"], total["retained"]) == (2, 1, 0.5)
+    assert r[FC]["retained"] == 0.0 and r["Technology"]["retained"] == 1.0
 
 
-def test_trained_vs_not():
-    attended = {a["user_id"] for a in ATTENDANCE}
-    w12 = {r["user_id"]: r for r in USAGE if r["week_no"] == 12}
-    people = [u for u in USERS.values() if u["team"] in PILOT and u["is_champion"] == "0"]
-    got = {r["grp"]: r for r in M["trained_vs_not_week12"]}
-    for label, flag in [("Attended training", True), ("Did not attend", False)]:
-        rows = [w12[u["user_id"]] for u in people if (u["user_id"] in attended) == flag]
-        assert got[label]["users"] == len(rows)
-        assert got[label]["regular_pct"] == rate(rows)
+def test_champion_reach_excludes_the_champions_themselves(m):
+    reach = m["champion_reach"]
+    assert (reach["colleagues"], reach["reached"], reach["reach"]) == (2, 1, 0.5)
 
 
-def test_champion_reach():
-    people = {u["user_id"] for u in USERS.values() if u["team"] in PILOT and u["is_champion"] == "0"}
-    reached = {a["user_id"] for a in ATTENDANCE if SESSIONS[a["session_id"]]["champion_led"] == "1"} & people
-    got = M["champion_reach"][0]
-    assert (got["colleagues"], got["reached"]) == (len(people), len(reached))
-    assert got["reach_pct"] == pct(len(reached), len(people))
-
-
-def test_time_saved():
-    regular = sum(1 for r in USAGE if r["week_no"] == 12 and r["regular"])
-    got = M["time_saved"][0]
-    assert got["median_minutes"] == statistics.median(SURVEY)
-    assert got["responses"] == len(SURVEY)
-    assert got["est_hours_per_week"] == round(statistics.median(SURVEY) * regular / 60, 1)
-
-
-def test_only_regular_users_answered_the_survey():
-    w12 = {r["user_id"] for r in USAGE if r["week_no"] == 12 and r["regular"]}
-    assert {r["user_id"] for r in read("survey_time_saved")} <= w12
+def test_counts_are_whole_numbers(m):
+    assert isinstance(m["headline"]["licensed"], int)
+    assert isinstance(m["funnel"][0]["users"], int)
